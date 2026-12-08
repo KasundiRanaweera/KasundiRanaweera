@@ -54,18 +54,18 @@
       <p align="center"><sub><a href="https://github.com/KasundiRanaweera/ex3_fullstack_module_nsbm">Source</a></sub></p>
     </td>
     <td width="50%">
-      <a href="https://github.com/KasundiRanaweera/Glimzi_Sticker_Gifting_App"><img src="./assets/projects/Glimzi_Sticker_Gifting_App.svg" width="100%" alt="Glimzi Sticker Gifting App — Marketing website and API for Glimzi, a fictional app for sending greeting cards with stickers, gift cards from independent shops and small cash gifts"/></a>
-      <p align="center"><sub><a href="https://github.com/KasundiRanaweera/Glimzi_Sticker_Gifting_App">Source</a></sub></p>
+      <a href="https://github.com/KasundiRanaweera/forge"><img src="./assets/projects/forge.svg" width="100%" alt="Forge — An autonomous, multi-agent software engineering CLI. Run it inside a repo, give it a goal, and it explores, plans, edits, runs commands, verifies its "/></a>
+      <p align="center"><sub><a href="https://github.com/KasundiRanaweera/forge">Source</a></sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/KasundiRanaweera/My_LLM_Learning_Projects"><img src="./assets/projects/My_LLM_Learning_Projects.svg" width="100%" alt="LLM Learning Projects — Notebooks from my day-by-day LLM learning path — prompting, tool calling and building blocks for agents."/></a>
-      <p align="center"><sub><a href="https://github.com/KasundiRanaweera/My_LLM_Learning_Projects">Source</a></sub></p>
+      <a href="https://github.com/KasundiRanaweera/PUSL3123-CIFAR10-Coursework-"><img src="./assets/projects/PUSL3123-CIFAR10-Coursework-.svg" width="100%" alt="PUSL3123 CIFAR10 Coursework — Neural network image classification on CIFAR-10 using PyTorch: MLP vs CNN, regularisation (dropout, data augmentation), and the effect of model width "/></a>
+      <p align="center"><sub><a href="https://github.com/KasundiRanaweera/PUSL3123-CIFAR10-Coursework-">Source</a></sub></p>
     </td>
     <td width="50%">
-      <a href="https://github.com/KasundiRanaweera/My_First_AI_Agent"><img src="./assets/projects/My_First_AI_Agent.svg" width="100%" alt="My First AI Agent — A personal assistant that understands requests, picks the right tool and acts — built from scratch in Python on a local Llama 3.1 model."/></a>
-      <p align="center"><sub><a href="https://github.com/KasundiRanaweera/My_First_AI_Agent">Source</a></sub></p>
+      <a href="https://github.com/KasundiRanaweera/Glimzi_Sticker_Gifting_App"><img src="./assets/projects/Glimzi_Sticker_Gifting_App.svg" width="100%" alt="Glimzi Sticker Gifting App — Marketing website and API for Glimzi, a fictional app for sending greeting cards with stickers, gift cards from independent shops and small cash gifts"/></a>
+      <p align="center"><sub><a href="https://github.com/KasundiRanaweera/Glimzi_Sticker_Gifting_App">Source</a></sub></p>
     </td>
   </tr>
 </table>
@@ -77,6 +77,16 @@
 <br/>
 
 <table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/KasundiRanaweera/My_LLM_Learning_Projects"><img src="./assets/projects/My_LLM_Learning_Projects.svg" width="100%" alt="LLM Learning Projects — Notebooks from my day-by-day LLM learning path — prompting, tool calling and building blocks for agents."/></a>
+      <p align="center"><sub><a href="https://github.com/KasundiRanaweera/My_LLM_Learning_Projects">Source</a></sub></p>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/KasundiRanaweera/My_First_AI_Agent"><img src="./assets/projects/My_First_AI_Agent.svg" width="100%" alt="My First AI Agent — A personal assistant that understands requests, picks the right tool and acts — built from scratch in Python on a local Llama 3.1 model."/></a>
+      <p align="center"><sub><a href="https://github.com/KasundiRanaweera/My_First_AI_Agent">Source</a></sub></p>
+    </td>
+  </tr>
   <tr>
     <td width="50%">
       <a href="ceylon-petals.vercel.app"><img src="./assets/projects/Ceylon_Petals.svg" width="100%" alt="Ceylon Petals — A complete online flower shop  with an AI chat assistant. Customers browse bouquets, hampers and plants, pay by card (PayHere), cash on delivery or Wh"/></a>
