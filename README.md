@@ -30,8 +30,8 @@
       <p align="center"><sub><a href="https://talentbridge-application-tracking-system.vercel.app">Live demo</a> · <a href="https://github.com/KasundiRanaweera/Application_Tracking_System-Backend">Backend</a> · <a href="https://github.com/KasundiRanaweera/Application_Tracking_System-Frontend">Frontend</a> · <a href="https://application-tracking-system-backend.onrender.com/swagger-ui.html">API docs</a></sub></p>
     </td>
     <td width="50%">
-      <a href="https://ceylon-petals.vercel.app/"><img src="./assets/card-ceylon-petals.svg" width="100%" alt="Ceylon Petals — full-stack flower shop for Sri Lanka. TypeScript, React 19, Express 5, Prisma, PostgreSQL. Live demo."/></a>
-      <p align="center"><sub><a href="https://ceylon-petals.vercel.app/">Live demo</a> · <a href="https://github.com/KasundiRanaweera/Flower_Shop">Source</a></sub></p>
+      <a href="https://ceylon-petals.vercel.app/"><img src="./assets/card-ceylon-petals.svg" width="100%" alt="Ceylon Petals — full-stack flower shop for Sri Lanka with an AI chat assistant. TypeScript, React 19, Express 5, Prisma, PostgreSQL. Live demo."/></a>
+      <p align="center"><sub><a href="https://ceylon-petals.vercel.app/">Live demo</a> · <a href="https://github.com/KasundiRanaweera/Ceylon_Petals">Source</a></sub></p>
     </td>
   </tr>
   <tr>
@@ -50,22 +50,22 @@
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/KasundiRanaweera/ex3_fullstack_module_nsbm"><img src="./assets/projects/ex3_fullstack_module_nsbm.svg" width="100%" alt="Ex3 Fullstack Module Nsbm — A fresh project — the README is on its way."/></a>
-      <p align="center"><sub><a href="https://github.com/KasundiRanaweera/ex3_fullstack_module_nsbm">Source</a></sub></p>
+      <a href="https://github.com/KasundiRanaweera/forge"><img src="./assets/projects/forge.svg" width="100%" alt="FORGE — Autonomous multi-agent coding CLI: give it a goal inside a repo and it explores, plans, edits, runs commands and verifies its work."/></a>
+      <p align="center"><sub><a href="https://github.com/KasundiRanaweera/forge">Source</a></sub></p>
     </td>
     <td width="50%">
-      <a href="https://github.com/KasundiRanaweera/forge"><img src="./assets/projects/forge.svg" width="100%" alt="Forge — An autonomous, multi-agent software engineering CLI. Run it inside a repo, give it a goal, and it explores, plans, edits, runs commands, verifies its "/></a>
-      <p align="center"><sub><a href="https://github.com/KasundiRanaweera/forge">Source</a></sub></p>
+      <a href="https://github.com/KasundiRanaweera/PUSL3123-CIFAR10-Coursework-"><img src="./assets/projects/PUSL3123-CIFAR10-Coursework-.svg" width="100%" alt="CIFAR-10 Image Classification — PyTorch coursework comparing MLP and CNN image classifiers, then testing dropout, data augmentation, and network width and depth."/></a>
+      <p align="center"><sub><a href="https://github.com/KasundiRanaweera/PUSL3123-CIFAR10-Coursework-">Source</a></sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/KasundiRanaweera/PUSL3123-CIFAR10-Coursework-"><img src="./assets/projects/PUSL3123-CIFAR10-Coursework-.svg" width="100%" alt="PUSL3123 CIFAR10 Coursework — Neural network image classification on CIFAR-10 using PyTorch: MLP vs CNN, regularisation (dropout, data augmentation), and the effect of model width "/></a>
-      <p align="center"><sub><a href="https://github.com/KasundiRanaweera/PUSL3123-CIFAR10-Coursework-">Source</a></sub></p>
+      <a href="https://github.com/KasundiRanaweera/Glimzi_Sticker_Gifting_App"><img src="./assets/projects/Glimzi_Sticker_Gifting_App.svg" width="100%" alt="Glimzi — Sticker Gifting — Website and API, still in progress, for a fictional app that sends sticker greeting cards, gift cards and small cash gifts."/></a>
+      <p align="center"><sub><a href="https://github.com/KasundiRanaweera/Glimzi_Sticker_Gifting_App">Source</a></sub></p>
     </td>
     <td width="50%">
-      <a href="https://github.com/KasundiRanaweera/Glimzi_Sticker_Gifting_App"><img src="./assets/projects/Glimzi_Sticker_Gifting_App.svg" width="100%" alt="Glimzi Sticker Gifting App — Marketing website and API for Glimzi, a fictional app for sending greeting cards with stickers, gift cards from independent shops and small cash gifts"/></a>
-      <p align="center"><sub><a href="https://github.com/KasundiRanaweera/Glimzi_Sticker_Gifting_App">Source</a></sub></p>
+      <a href="https://github.com/KasundiRanaweera/My_LLM_Learning_Projects"><img src="./assets/projects/My_LLM_Learning_Projects.svg" width="100%" alt="LLM Learning Projects — Notebooks from my day-by-day LLM learning path — prompting, tool calling and building blocks for agents."/></a>
+      <p align="center"><sub><a href="https://github.com/KasundiRanaweera/My_LLM_Learning_Projects">Source</a></sub></p>
     </td>
   </tr>
 </table>
@@ -79,18 +79,8 @@
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/KasundiRanaweera/My_LLM_Learning_Projects"><img src="./assets/projects/My_LLM_Learning_Projects.svg" width="100%" alt="LLM Learning Projects — Notebooks from my day-by-day LLM learning path — prompting, tool calling and building blocks for agents."/></a>
-      <p align="center"><sub><a href="https://github.com/KasundiRanaweera/My_LLM_Learning_Projects">Source</a></sub></p>
-    </td>
-    <td width="50%">
       <a href="https://github.com/KasundiRanaweera/My_First_AI_Agent"><img src="./assets/projects/My_First_AI_Agent.svg" width="100%" alt="My First AI Agent — A personal assistant that understands requests, picks the right tool and acts — built from scratch in Python on a local Llama 3.1 model."/></a>
       <p align="center"><sub><a href="https://github.com/KasundiRanaweera/My_First_AI_Agent">Source</a></sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="ceylon-petals.vercel.app"><img src="./assets/projects/Ceylon_Petals.svg" width="100%" alt="Ceylon Petals — A complete online flower shop  with an AI chat assistant. Customers browse bouquets, hampers and plants, pay by card (PayHere), cash on delivery or Wh"/></a>
-      <p align="center"><sub><a href="https://github.com/KasundiRanaweera/Ceylon_Petals">Source</a> · <a href="ceylon-petals.vercel.app">Live demo</a></sub></p>
     </td>
     <td width="50%">
       <a href="https://github.com/KasundiRanaweera/Regression_ml_project"><img src="./assets/projects/Regression_ml_project.svg" width="100%" alt="Regression ML — Linear vs. polynomial regression on the diabetes dataset, evaluated with RMSE and R² and explained with feature coefficients."/></a>
@@ -126,7 +116,7 @@
 
 ## ✦ &nbsp;Tech stack
 
-<img src="./assets/tech-galaxy.svg" width="100%" alt="My tech stack: languages (Java, Python, TypeScript, JavaScript, Dart, C#, C++), frameworks (React, Vite, Tailwind, Flutter, Spring Boot, Node.js, Express, .NET, HTML, CSS) and data, AI & tools (PostgreSQL, Prisma, SQLite, Firebase, Supabase, scikit-learn, pandas, Jupyter, Ollama, Groq, Gradio, Git, GitHub Actions, Docker, Vercel, Postman, Jest, Cypress)"/>
+<img src="./assets/tech-galaxy.svg" width="100%" alt="My tech stack: languages (Java, Python, TypeScript, JavaScript, Dart, C#, C++), frameworks (React, Vite, Tailwind, Flutter, Spring Boot, Node.js, Express, .NET, HTML, CSS, Next.js) and data, AI & tools (PostgreSQL, Prisma, SQLite, Firebase, Supabase, scikit-learn, PyTorch, pandas, Jupyter, Ollama, Groq, Gradio, Git, GitHub Actions, Docker, Vercel, Postman, Jest, Cypress)"/>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 

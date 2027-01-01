@@ -303,10 +303,10 @@ ORBITS = [  # (label, ring colour, radius, seconds per turn, [(name, icon source
     ("Frameworks", AZURE, 182, 75, [
         ("React", "react"), ("Vite", "vite"), ("Tailwind", "tailwind"), ("Flutter", "flutter"),
         ("Spring Boot", "spring"), ("Node.js", "nodejs"), ("Express", "express"), (".NET", "dotnet"),
-        ("HTML", "html"), ("CSS", "css")]),
+        ("HTML", "html"), ("CSS", "css"), ("Next.js", "nextjs")]),
     ("Data, AI & Tools", INDIGO, 260, 110, [
         ("PostgreSQL", "postgres"), ("Prisma", "prisma"), ("SQLite", "sqlite"), ("Firebase", "firebase"),
-        ("Supabase", "supabase"), ("scikit-learn", "sklearn"), ("pandas", ("si", "pandas", "#ffffff")),
+        ("Supabase", "supabase"), ("scikit-learn", "sklearn"), ("PyTorch", "pytorch"), ("pandas", ("si", "pandas", "#ffffff")),
         ("Jupyter", ("si", "jupyter", "#F37626")), ("Ollama", ("si", "ollama", "#ffffff")),
         ("Groq", ("mono", "Gq", "#F55036")), ("Gradio", ("mono", "Gr", "#F97316")), ("Git", "git"),
         ("GitHub Actions", "githubactions"), ("Docker", "docker"), ("Vercel", "vercel"), ("Postman", "postman"),
@@ -480,8 +480,8 @@ FEATURED = [
                      "Spring Boot API on Render, React 19 SPA on Vercel."],
          stack=["Java 21", "Spring Boot", "React 19", "Tailwind", "Docker"]),
     dict(file="card-ceylon-petals.svg", number="02", emoji="💐", title="Ceylon Petals", tag="e-commerce · flower shop", accent=AZURE, live=True,
-         desc_lines=["Full-stack flower shop for Sri Lanka — storefront, PayHere",
-                     "card checkout, COD and WhatsApp orders, plus an owner",
+         desc_lines=["Flower shop for Sri Lanka with an AI chat assistant,",
+                     "PayHere cards, COD and WhatsApp orders, plus an owner",
                      "console for orders, stock, customers and analytics."],
          stack=["TypeScript", "React 19", "Express 5", "Prisma", "PostgreSQL"]),
     dict(file="card-hotel-agent.svg", number="03", emoji="🏨", title="Hotel AI Agent", tag="llm · tool calling", accent=CYAN, live=False,

@@ -8,7 +8,7 @@
   "featured": [
     "Application_Tracking_System-Backend",
     "Application_Tracking_System-Frontend",
-    "Flower_Shop",
+    "Ceylon_Petals",
     "Hotel_Management_AI_Agent",
     "GoodDeeds-Main-App",
     "GoodDeeds-MobileApp"
@@ -19,10 +19,29 @@
     "exam",
     "pusl2020inclass-day2",
     "mobile-devops1",
-    "practical_github_actions"
+    "practical_github_actions",
+    "ex3_fullstack_module_nsbm"
   ],
 
   "overrides": {
+    "forge": {
+      "title": "FORGE",
+      "emoji": "🛠️",
+      "description": "Autonomous multi-agent coding CLI: give it a goal inside a repo and it explores, plans, edits, runs commands and verifies its work.",
+      "stack": ["Python", "CrewAI", "MCP", "Docker"]
+    },
+    "PUSL3123-CIFAR10-Coursework-": {
+      "title": "CIFAR-10 Image Classification",
+      "emoji": "🧠",
+      "description": "PyTorch coursework comparing MLP and CNN image classifiers, then testing dropout, data augmentation, and network width and depth.",
+      "stack": ["Python", "PyTorch", "Jupyter"]
+    },
+    "Glimzi_Sticker_Gifting_App": {
+      "title": "Glimzi — Sticker Gifting",
+      "emoji": "💌",
+      "description": "Website and API, still in progress, for a fictional app that sends sticker greeting cards, gift cards and small cash gifts.",
+      "stack": ["Next.js", "TypeScript", "Tailwind", "Express 5"]
+    },
     "University-Shuttle-Service-": {
       "title": "Campus Shuttle Service",
       "emoji": "🚌",

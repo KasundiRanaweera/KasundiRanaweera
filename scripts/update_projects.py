@@ -75,8 +75,11 @@ def collect():
         o = CONFIG["overrides"].get(r["name"], {})
         created = datetime.fromisoformat(r["created_at"].replace("Z", "+00:00"))
         lang = r["language"] or ""
+        homepage = r["homepage"] or ""
+        if homepage and "://" not in homepage:      # GitHub allows "site.com"; a README would treat it as a relative link
+            homepage = f"https://{homepage}"
         projects.append(dict(
-            name=r["name"], url=r["html_url"], homepage=r["homepage"] or "",
+            name=r["name"], url=r["html_url"], homepage=homepage,
             title=o.get("title") or pretty(r["name"]),
             desc=o.get("description") or (r["description"] or "").strip() or readme_blurb(r)
                  or "A fresh project — the README is on its way.",
