@@ -21,7 +21,8 @@
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-## ✦ &nbsp;Featured work
+<details open>
+<summary><h2>✦ &nbsp;Featured work</h2></summary>
 
 <table>
   <tr>
@@ -70,6 +71,8 @@
   </tr>
 </table>
 <!-- LATEST-PROJECTS:END -->
+
+</details>
 
 <!-- MORE-PROJECTS:START -->
 <details>
