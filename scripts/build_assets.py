@@ -525,9 +525,31 @@ def divider():
     out("divider.svg", svg(W, H, style, body, "divider"))
 
 
+def arrow():
+    """Bobbing chevron beside a collapsible heading. Keep it inside <picture>: GitHub links bare images, which blocks the toggle."""
+    style = """
+.c { animation: drop 1.6s ease-in-out infinite; }
+@keyframes drop { 0%, 100% { transform: translateY(-2px); } 50% { transform: translateY(3px); } }
+.h { transform-box: fill-box; transform-origin: center; animation: halo 3.2s ease-in-out infinite alternate; }
+@keyframes halo { from { opacity: .25; transform: scale(.88); } to { opacity: .6; transform: scale(1); } }"""
+    body = f"""
+<defs>
+  <linearGradient id="r" x1="0" y1="0" x2="1" y2="1">{stops(RING)}</linearGradient>
+  <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{BG2}"/><stop offset="1" stop-color="{BG0}"/></linearGradient>
+</defs>
+<circle class="h" cx="24" cy="24" r="23" fill="{AZURE}" fill-opacity=".35"/>
+<circle cx="24" cy="24" r="18" fill="url(#b)" stroke="url(#r)" stroke-width="2"/>
+<g class="c" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+  <path d="M17,17 L24,24 L31,17" stroke="{CYAN}" stroke-opacity=".45"/>
+  <path d="M17,24 L24,31 L31,24" stroke="{SKY}"/>
+</g>
+"""
+    out("arrow.svg", svg(48, 48, style, body, "Show or hide"))
+
+
 if __name__ == "__main__":
     detect_new_tech()
     if "--galaxy-only" in sys.argv:          # what the scheduled workflow runs
         galaxy()
     else:
-        hero(); galaxy(); featured(); divider()
+        hero(); galaxy(); featured(); divider(); arrow()

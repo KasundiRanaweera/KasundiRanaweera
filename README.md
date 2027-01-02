@@ -21,8 +21,8 @@
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-<details open>
-<summary><h2>✦ &nbsp;Featured work</h2></summary>
+<details>
+<summary><h2>✦ &nbsp;Featured work &nbsp;<picture><img src="./assets/arrow.svg" height="34" align="texttop" alt=""/></picture></h2></summary>
 
 <table>
   <tr>
